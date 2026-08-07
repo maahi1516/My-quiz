@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Assessment</title>
+    <script src="https://jsdelivr.net"></script>
+</head>
+<body class="bg-slate-50 flex items-center justify-center min-h-screen p-4 font-sans antialiased text-slate-800">
+    <main class="w-full max-w-xl bg-white rounded-2xl shadow-xl border border-slate-100 overflow-hidden transition-all duration-300">
+        <div class="bg-slate-900 px-6 py-4 flex items-center justify-between text-white">
+            <span class="text-sm font-semibold tracking-wide uppercase text-slate-400">Quiz Assessment</span>
+            <span id="progress-text" class="text-xs bg-slate-800 px-2.5 py-1 rounded-full font-mono">Question 0/0</span>
+        </div>
+        <div class="w-full h-1.5 bg-slate-100">
+            <div id="progress-bar" class="h-full bg-emerald-500 w-0 transition-all duration-500 ease-out"></div>
+        </div>
+        <div class="p-6 sm:p-8">
+            <div id="quiz-screen">
+                <h2 id="question-text" class="text-xl font-bold text-slate-900 mb-6 leading-snug min-h-[56px]">Loading question...</h2>
+                <div id="options-container" class="space-y-3"></div>
+                <div class="mt-8 pt-4 border-t border-slate-100 flex justify-end">
+                    <button id="next-btn" class="hidden cursor-pointer bg-slate-900 hover:bg-slate-800 text-white font-semibold py-2.5 px-6 rounded-xl transition-all shadow-md active:scale-98">Next Question</button>
+                </div>
+            </div>
+            <div id="result-screen" class="hidden text-center py-4">
+                <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg xmlns="http://w3.org" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                </div>
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Assessment Complete</h2>
+                <p class="text-slate-500 mb-6">Your performance data has been processed.</p>
+                <div class="bg-slate-50 border border-slate-100 rounded-2xl p-6 max-w-sm mx-auto mb-8">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-1">Final Score</span>
+                    <span id="final-score" class="text-4xl font-black text-slate-900 font-mono">0 / 0</span>
+                </div>
+                <button id="restart-btn" class="cursor-pointer border-2 border-slate-200 hover:border-slate-900 text-slate-700 hover:text-slate-900 font-semibold py-2.5 px-6 rounded-xl transition-all active:scale-98">Retake Quiz</button>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
