@@ -1,2 +1,2 @@
-# My-quiz
+# my-quiz
 Quiz 
